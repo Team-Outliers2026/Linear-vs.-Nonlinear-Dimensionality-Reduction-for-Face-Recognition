@@ -1,0 +1,61 @@
+protocol,setting,classifier,method,pca_acc,method_acc,diff_pts,test,stat,p,p_holm,verdict
+orl,3/person,1-NN,isomap,88.36,71.75,-16.61,corrected t,-3.997,0.0031,0.0552,no sig. difference
+orl,3/person,soft k-NN,isomap,79.96,65.21,-14.75,corrected t,-3.848,0.0039,0.0627,no sig. difference
+orl,3/person,LDA,isomap,86.14,40.0,-46.14,corrected t,-3.628,0.0055,0.077,no sig. difference
+orl,3/person,linear SVM,isomap,86.96,24.46,-62.5,corrected t,-23.336,0.0,0.0,worse than PCA
+orl,3/person,RBF SVM,isomap,85.43,10.71,-74.71,corrected t,-16.085,0.0,0.0,worse than PCA
+orl,4/person,1-NN,isomap,91.88,76.38,-15.5,corrected t,-3.716,0.0048,0.072,no sig. difference
+orl,4/person,soft k-NN,isomap,84.62,71.92,-12.71,corrected t,-2.408,0.0394,0.2461,no sig. difference
+orl,4/person,LDA,isomap,93.38,76.25,-17.12,corrected t,-3.572,0.006,0.077,no sig. difference
+orl,4/person,linear SVM,isomap,91.46,58.83,-32.62,corrected t,-4.702,0.0011,0.0297,worse than PCA
+orl,4/person,RBF SVM,isomap,91.04,58.67,-32.37,corrected t,-4.526,0.0014,0.033,worse than PCA
+orl,5/person,1-NN,isomap,94.35,80.0,-14.35,corrected t,-4.438,0.0016,0.0358,worse than PCA
+orl,5/person,soft k-NN,isomap,88.25,74.35,-13.9,corrected t,-3.586,0.0059,0.077,no sig. difference
+orl,5/person,LDA,isomap,96.3,84.6,-11.7,corrected t,-2.812,0.0203,0.1624,no sig. difference
+orl,5/person,linear SVM,isomap,94.1,72.7,-21.4,corrected t,-5.533,0.0004,0.0108,worse than PCA
+orl,5/person,RBF SVM,isomap,94.55,76.4,-18.15,corrected t,-4.333,0.0019,0.0379,worse than PCA
+orl,6/person,1-NN,isomap,95.5,83.19,-12.31,corrected t,-5.086,0.0007,0.0184,worse than PCA
+orl,6/person,soft k-NN,isomap,91.38,77.56,-13.81,corrected t,-3.33,0.0088,0.0967,no sig. difference
+orl,6/person,LDA,isomap,97.56,86.0,-11.56,corrected t,-4.212,0.0023,0.0431,worse than PCA
+orl,6/person,linear SVM,isomap,95.25,78.0,-17.25,corrected t,-6.748,0.0001,0.0029,worse than PCA
+orl,6/person,RBF SVM,isomap,96.31,82.5,-13.81,corrected t,-4.635,0.0012,0.0307,worse than PCA
+yale,leave-one-condition-out,1-NN,isomap,89.09,78.79,-10.3,McNemar,-17.0,0.0001,0.0027,worse than PCA
+yale,leave-one-condition-out,soft k-NN,isomap,83.03,77.58,-5.45,McNemar,-9.0,0.0352,0.2461,no sig. difference
+yale,leave-one-condition-out,LDA,isomap,91.52,72.12,-19.39,McNemar,-32.0,0.0,0.0,worse than PCA
+yale,leave-one-condition-out,linear SVM,isomap,90.91,58.18,-32.73,McNemar,-54.0,0.0,0.0,worse than PCA
+yale,leave-one-condition-out,RBF SVM,isomap,90.91,39.39,-51.52,McNemar,-85.0,0.0,0.0,worse than PCA
+eyb_random,10/person,1-NN,isomap,49.63,29.87,-19.76,corrected t,-2.315,0.0816,0.3642,no sig. difference
+eyb_random,10/person,soft k-NN,isomap,45.4,28.57,-16.83,corrected t,-2.419,0.0728,0.3642,no sig. difference
+eyb_random,10/person,LDA,isomap,84.62,39.44,-45.18,corrected t,-4.525,0.0106,0.1062,no sig. difference
+eyb_random,10/person,linear SVM,isomap,81.64,26.14,-55.5,corrected t,-7.572,0.0016,0.0358,worse than PCA
+eyb_random,10/person,RBF SVM,isomap,82.55,38.32,-44.23,corrected t,-6.397,0.0031,0.0552,no sig. difference
+eyb_random,20/person,1-NN,isomap,59.39,39.61,-19.78,corrected t,-7.968,0.0013,0.0323,worse than PCA
+eyb_random,20/person,soft k-NN,isomap,55.89,38.43,-17.46,corrected t,-4.504,0.0108,0.1062,no sig. difference
+eyb_random,20/person,LDA,isomap,88.6,49.45,-39.15,corrected t,-13.279,0.0002,0.0058,worse than PCA
+eyb_random,20/person,linear SVM,isomap,88.03,41.55,-46.48,corrected t,-15.947,0.0001,0.003,worse than PCA
+eyb_random,20/person,RBF SVM,isomap,90.02,50.39,-39.63,corrected t,-8.4,0.0011,0.0297,worse than PCA
+eyb_random,30/person,1-NN,isomap,63.73,45.96,-17.77,corrected t,-11.213,0.0004,0.0108,worse than PCA
+eyb_random,30/person,soft k-NN,isomap,62.28,44.9,-17.38,corrected t,-16.233,0.0001,0.0029,worse than PCA
+eyb_random,30/person,LDA,isomap,89.58,57.65,-31.94,corrected t,-20.979,0.0,0.0011,worse than PCA
+eyb_random,30/person,linear SVM,isomap,91.42,54.07,-37.35,corrected t,-71.149,0.0,0.0,worse than PCA
+eyb_random,30/person,RBF SVM,isomap,93.53,60.98,-32.55,corrected t,-14.31,0.0001,0.0044,worse than PCA
+eyb_light,train S1 -> test S2,1-NN,isomap,94.44,79.94,-14.51,McNemar,-47.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S2,soft k-NN,isomap,91.05,75.31,-15.74,McNemar,-51.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S2,LDA,isomap,100.0,90.74,-9.26,McNemar,-30.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S2,linear SVM,isomap,99.69,72.53,-27.16,McNemar,-88.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S2,RBF SVM,isomap,99.69,75.62,-24.07,McNemar,-78.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S3,1-NN,isomap,50.19,27.38,-22.81,McNemar,-60.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S3,soft k-NN,isomap,45.63,25.86,-19.77,McNemar,-52.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S3,LDA,isomap,81.37,34.22,-47.15,McNemar,-124.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S3,linear SVM,isomap,79.09,20.15,-58.94,McNemar,-155.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S3,RBF SVM,isomap,60.84,14.83,-46.01,McNemar,-121.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S4,1-NN,isomap,27.98,15.57,-12.41,McNemar,-51.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S4,soft k-NN,isomap,26.28,15.09,-11.19,McNemar,-46.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S4,LDA,isomap,55.96,20.44,-35.52,McNemar,-146.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S4,linear SVM,isomap,52.31,14.36,-37.96,McNemar,-156.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S4,RBF SVM,isomap,18.98,7.79,-11.19,McNemar,-46.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S5,1-NN,isomap,5.22,5.9,0.68,McNemar,3.0,0.69,0.7542,no sig. difference
+eyb_light,train S1 -> test S5,soft k-NN,isomap,5.67,4.08,-1.59,McNemar,-7.0,0.1892,0.5677,no sig. difference
+eyb_light,train S1 -> test S5,LDA,isomap,28.8,6.58,-22.22,McNemar,-98.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S5,linear SVM,isomap,25.4,4.31,-21.09,McNemar,-93.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S5,RBF SVM,isomap,4.54,3.17,-1.36,McNemar,-6.0,0.3771,0.7542,no sig. difference
