@@ -1,0 +1,49 @@
+protocol,setting,classifier,method,mean,std
+eyb_light,train S1 -> test S2,RBF SVM,isomap,91.98,
+eyb_light,train S1 -> test S2,RBF SVM,pca,98.15,
+eyb_light,train S1 -> test S2,linear SVM,isomap,78.4,
+eyb_light,train S1 -> test S2,linear SVM,pca,100.0,
+eyb_light,train S1 -> test S3,RBF SVM,isomap,37.26,
+eyb_light,train S1 -> test S3,RBF SVM,pca,60.84,
+eyb_light,train S1 -> test S3,linear SVM,isomap,24.33,
+eyb_light,train S1 -> test S3,linear SVM,pca,79.09,
+eyb_light,train S1 -> test S4,RBF SVM,isomap,22.14,
+eyb_light,train S1 -> test S4,RBF SVM,pca,35.77,
+eyb_light,train S1 -> test S4,linear SVM,isomap,16.3,
+eyb_light,train S1 -> test S4,linear SVM,pca,54.01,
+eyb_light,train S1 -> test S5,RBF SVM,isomap,6.58,
+eyb_light,train S1 -> test S5,RBF SVM,pca,6.58,
+eyb_light,train S1 -> test S5,linear SVM,isomap,4.76,
+eyb_light,train S1 -> test S5,linear SVM,pca,25.4,
+eyb_random,10/person,RBF SVM,isomap,39.26,2.27
+eyb_random,10/person,RBF SVM,pca,66.65,1.95
+eyb_random,10/person,linear SVM,isomap,29.6,3.13
+eyb_random,10/person,linear SVM,pca,83.6,0.86
+eyb_random,20/person,RBF SVM,isomap,52.38,1.84
+eyb_random,20/person,RBF SVM,pca,81.73,1.69
+eyb_random,20/person,linear SVM,isomap,43.59,0.8
+eyb_random,20/person,linear SVM,pca,89.98,0.98
+eyb_random,30/person,RBF SVM,isomap,61.37,1.74
+eyb_random,30/person,RBF SVM,pca,88.7,0.97
+eyb_random,30/person,linear SVM,isomap,54.63,1.15
+eyb_random,30/person,linear SVM,pca,92.87,0.87
+orl,3/person,RBF SVM,isomap,71.89,3.27
+orl,3/person,RBF SVM,pca,89.75,1.17
+orl,3/person,linear SVM,isomap,50.61,2.79
+orl,3/person,linear SVM,pca,89.36,1.58
+orl,4/person,RBF SVM,isomap,82.08,3.44
+orl,4/person,RBF SVM,pca,93.12,2.39
+orl,4/person,linear SVM,isomap,66.71,3.97
+orl,4/person,linear SVM,pca,92.96,1.82
+orl,5/person,RBF SVM,isomap,86.5,2.45
+orl,5/person,RBF SVM,pca,96.2,1.72
+orl,5/person,linear SVM,isomap,77.0,2.94
+orl,5/person,linear SVM,pca,95.9,1.43
+orl,6/person,RBF SVM,isomap,88.38,1.56
+orl,6/person,RBF SVM,pca,97.44,1.08
+orl,6/person,linear SVM,isomap,80.31,3.39
+orl,6/person,linear SVM,pca,96.75,1.55
+yale,leave-one-condition-out,RBF SVM,isomap,79.39,24.49
+yale,leave-one-condition-out,RBF SVM,pca,90.91,14.38
+yale,leave-one-condition-out,linear SVM,isomap,70.91,25.87
+yale,leave-one-condition-out,linear SVM,pca,90.91,17.96

@@ -1,0 +1,25 @@
+protocol,setting,classifier,method,pca_acc,method_acc,diff_pts,test,stat,p,p_holm,verdict
+orl,3/person,linear SVM,isomap,89.36,50.61,-38.75,corrected t,-7.537,0.0,0.0005,worse than PCA
+orl,3/person,RBF SVM,isomap,89.75,71.89,-17.86,corrected t,-4.258,0.0021,0.0148,worse than PCA
+orl,4/person,linear SVM,isomap,92.96,66.71,-26.25,corrected t,-4.783,0.001,0.009,worse than PCA
+orl,4/person,RBF SVM,isomap,93.12,82.08,-11.04,corrected t,-2.457,0.0364,0.0727,no sig. difference
+orl,5/person,linear SVM,isomap,95.9,77.0,-18.9,corrected t,-5.382,0.0004,0.0049,worse than PCA
+orl,5/person,RBF SVM,isomap,96.2,86.5,-9.7,corrected t,-3.479,0.0069,0.0278,worse than PCA
+orl,6/person,linear SVM,isomap,96.75,80.31,-16.44,corrected t,-4.858,0.0009,0.009,worse than PCA
+orl,6/person,RBF SVM,isomap,97.44,88.38,-9.06,corrected t,-4.769,0.001,0.009,worse than PCA
+yale,leave-one-condition-out,linear SVM,isomap,90.91,70.91,-20.0,McNemar,-33.0,0.0,0.0,worse than PCA
+yale,leave-one-condition-out,RBF SVM,isomap,90.91,79.39,-11.52,McNemar,-19.0,0.0,0.0003,worse than PCA
+eyb_random,10/person,linear SVM,isomap,83.6,29.6,-54.0,corrected t,-6.488,0.0029,0.0175,worse than PCA
+eyb_random,10/person,RBF SVM,isomap,66.65,39.26,-27.39,corrected t,-4.285,0.0128,0.0384,worse than PCA
+eyb_random,20/person,linear SVM,isomap,89.98,43.59,-46.39,corrected t,-18.875,0.0,0.0006,worse than PCA
+eyb_random,20/person,RBF SVM,isomap,81.73,52.38,-29.36,corrected t,-6.483,0.0029,0.0175,worse than PCA
+eyb_random,30/person,linear SVM,isomap,92.87,54.63,-38.24,corrected t,-33.58,0.0,0.0001,worse than PCA
+eyb_random,30/person,RBF SVM,isomap,88.7,61.37,-27.33,corrected t,-17.001,0.0001,0.0008,worse than PCA
+eyb_light,train S1 -> test S2,linear SVM,isomap,100.0,78.4,-21.6,McNemar,-70.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S2,RBF SVM,isomap,98.15,91.98,-6.17,McNemar,-20.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S3,linear SVM,isomap,79.09,24.33,-54.75,McNemar,-144.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S3,RBF SVM,isomap,60.84,37.26,-23.57,McNemar,-62.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S4,linear SVM,isomap,54.01,16.3,-37.71,McNemar,-155.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S4,RBF SVM,isomap,35.77,22.14,-13.63,McNemar,-56.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S5,linear SVM,isomap,25.4,4.76,-20.63,McNemar,-91.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S5,RBF SVM,isomap,6.58,6.58,0.0,McNemar,0.0,1.0,1.0,no sig. difference
