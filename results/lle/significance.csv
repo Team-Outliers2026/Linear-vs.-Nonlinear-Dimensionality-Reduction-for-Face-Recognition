@@ -1,0 +1,61 @@
+protocol,setting,classifier,method,pca_acc,method_acc,diff_pts,test,stat,p,p_holm,verdict
+orl,3/person,1-NN,lle,88.36,87.5,-0.86,corrected t,-0.278,0.7876,1.0,no sig. difference
+orl,3/person,soft k-NN,lle,79.96,85.61,5.64,corrected t,1.971,0.0802,1.0,no sig. difference
+orl,3/person,LDA,lle,86.14,82.96,-3.18,corrected t,-0.521,0.6152,1.0,no sig. difference
+orl,3/person,linear SVM,lle,86.96,89.57,2.61,corrected t,0.665,0.5229,1.0,no sig. difference
+orl,3/person,RBF SVM,lle,85.43,89.29,3.86,corrected t,1.567,0.1515,1.0,no sig. difference
+orl,4/person,1-NN,lle,91.88,88.42,-3.46,corrected t,-1.121,0.2911,1.0,no sig. difference
+orl,4/person,soft k-NN,lle,84.62,88.0,3.38,corrected t,1.461,0.178,1.0,no sig. difference
+orl,4/person,LDA,lle,93.38,90.04,-3.33,corrected t,-1.048,0.3221,1.0,no sig. difference
+orl,4/person,linear SVM,lle,91.46,90.17,-1.29,corrected t,-0.478,0.6443,1.0,no sig. difference
+orl,4/person,RBF SVM,lle,91.04,91.54,0.5,corrected t,0.254,0.8052,1.0,no sig. difference
+orl,5/person,1-NN,lle,94.35,90.2,-4.15,corrected t,-1.938,0.0846,1.0,no sig. difference
+orl,5/person,soft k-NN,lle,88.25,90.4,2.15,corrected t,0.71,0.4957,1.0,no sig. difference
+orl,5/person,LDA,lle,96.3,91.9,-4.4,corrected t,-3.317,0.009,0.3339,no sig. difference
+orl,5/person,linear SVM,lle,94.1,91.95,-2.15,corrected t,-1.004,0.3416,1.0,no sig. difference
+orl,5/person,RBF SVM,lle,94.55,93.4,-1.15,corrected t,-0.664,0.5232,1.0,no sig. difference
+orl,6/person,1-NN,lle,95.5,91.88,-3.63,corrected t,-2.766,0.0219,0.7439,no sig. difference
+orl,6/person,soft k-NN,lle,91.38,91.38,0.0,corrected t,0.0,1.0,1.0,no sig. difference
+orl,6/person,LDA,lle,97.56,94.25,-3.31,corrected t,-2.304,0.0467,1.0,no sig. difference
+orl,6/person,linear SVM,lle,95.25,94.44,-0.81,corrected t,-0.328,0.7502,1.0,no sig. difference
+orl,6/person,RBF SVM,lle,96.31,93.94,-2.37,corrected t,-1.135,0.2857,1.0,no sig. difference
+yale,leave-one-condition-out,1-NN,lle,89.09,87.27,-1.82,McNemar,-3.0,0.5488,1.0,no sig. difference
+yale,leave-one-condition-out,soft k-NN,lle,83.03,87.88,4.85,McNemar,8.0,0.1153,1.0,no sig. difference
+yale,leave-one-condition-out,LDA,lle,91.52,88.48,-3.03,McNemar,-5.0,0.3323,1.0,no sig. difference
+yale,leave-one-condition-out,linear SVM,lle,90.91,89.7,-1.21,McNemar,-2.0,0.8036,1.0,no sig. difference
+yale,leave-one-condition-out,RBF SVM,lle,90.91,90.3,-0.61,McNemar,-1.0,1.0,1.0,no sig. difference
+eyb_random,10/person,1-NN,lle,49.63,59.17,9.54,corrected t,6.131,0.0036,0.1506,no sig. difference
+eyb_random,10/person,soft k-NN,lle,45.4,58.24,12.85,corrected t,6.241,0.0034,0.1445,no sig. difference
+eyb_random,10/person,LDA,lle,84.62,61.86,-22.76,corrected t,-3.069,0.0373,1.0,no sig. difference
+eyb_random,10/person,linear SVM,lle,81.64,64.42,-17.21,corrected t,-3.843,0.0184,0.6561,no sig. difference
+eyb_random,10/person,RBF SVM,lle,82.55,64.25,-18.3,corrected t,-9.446,0.0007,0.0336,worse than PCA
+eyb_random,20/person,1-NN,lle,59.39,65.69,6.3,corrected t,3.567,0.0234,0.7735,no sig. difference
+eyb_random,20/person,soft k-NN,lle,55.89,65.12,9.23,corrected t,2.499,0.0669,1.0,no sig. difference
+eyb_random,20/person,LDA,lle,88.6,67.9,-20.7,corrected t,-8.928,0.0009,0.0409,worse than PCA
+eyb_random,20/person,linear SVM,lle,88.03,74.95,-13.08,corrected t,-6.83,0.0024,0.1082,no sig. difference
+eyb_random,20/person,RBF SVM,lle,90.02,72.93,-17.09,corrected t,-12.078,0.0003,0.0135,worse than PCA
+eyb_random,30/person,1-NN,lle,63.73,72.21,8.48,corrected t,4.778,0.0088,0.3339,no sig. difference
+eyb_random,30/person,soft k-NN,lle,62.28,71.35,9.07,corrected t,4.854,0.0083,0.3243,no sig. difference
+eyb_random,30/person,LDA,lle,89.58,72.28,-17.3,corrected t,-23.78,0.0,0.0009,worse than PCA
+eyb_random,30/person,linear SVM,lle,91.42,82.23,-9.19,corrected t,-3.855,0.0182,0.6561,no sig. difference
+eyb_random,30/person,RBF SVM,lle,93.53,79.95,-13.58,corrected t,-6.705,0.0026,0.1133,no sig. difference
+eyb_light,train S1 -> test S2,1-NN,lle,94.44,95.68,1.23,McNemar,4.0,0.3877,1.0,no sig. difference
+eyb_light,train S1 -> test S2,soft k-NN,lle,91.05,96.3,5.25,McNemar,17.0,0.0005,0.0239,better than PCA
+eyb_light,train S1 -> test S2,LDA,lle,100.0,94.44,-5.56,McNemar,-18.0,0.0,0.0004,worse than PCA
+eyb_light,train S1 -> test S2,linear SVM,lle,99.69,95.68,-4.01,McNemar,-13.0,0.001,0.0449,worse than PCA
+eyb_light,train S1 -> test S2,RBF SVM,lle,99.69,96.6,-3.09,McNemar,-10.0,0.0063,0.2603,no sig. difference
+eyb_light,train S1 -> test S3,1-NN,lle,50.19,57.03,6.84,McNemar,18.0,0.0064,0.2603,no sig. difference
+eyb_light,train S1 -> test S3,soft k-NN,lle,45.63,57.03,11.41,McNemar,30.0,0.0,0.0,better than PCA
+eyb_light,train S1 -> test S3,LDA,lle,81.37,52.09,-29.28,McNemar,-77.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S3,linear SVM,lle,79.09,57.41,-21.67,McNemar,-57.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S3,RBF SVM,lle,60.84,59.7,-1.14,McNemar,-3.0,0.8304,1.0,no sig. difference
+eyb_light,train S1 -> test S4,1-NN,lle,27.98,27.98,0.0,McNemar,0.0,1.0,1.0,no sig. difference
+eyb_light,train S1 -> test S4,soft k-NN,lle,26.28,29.68,3.41,McNemar,14.0,0.098,1.0,no sig. difference
+eyb_light,train S1 -> test S4,LDA,lle,55.96,28.95,-27.01,McNemar,-111.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S4,linear SVM,lle,52.31,34.55,-17.76,McNemar,-73.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S4,RBF SVM,lle,18.98,30.66,11.68,McNemar,48.0,0.0,0.0005,better than PCA
+eyb_light,train S1 -> test S5,1-NN,lle,5.22,5.44,0.23,McNemar,1.0,1.0,1.0,no sig. difference
+eyb_light,train S1 -> test S5,soft k-NN,lle,5.67,6.58,0.91,McNemar,4.0,0.5034,1.0,no sig. difference
+eyb_light,train S1 -> test S5,LDA,lle,28.8,6.12,-22.68,McNemar,-100.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S5,linear SVM,lle,25.4,10.43,-14.97,McNemar,-66.0,0.0,0.0,worse than PCA
+eyb_light,train S1 -> test S5,RBF SVM,lle,4.54,4.99,0.45,McNemar,2.0,0.8714,1.0,no sig. difference

@@ -1,0 +1,121 @@
+protocol,setting,classifier,method,mean,std
+eyb_light,train S1 -> test S2,1-NN,lle,95.68,
+eyb_light,train S1 -> test S2,1-NN,pca,94.44,
+eyb_light,train S1 -> test S2,LDA,lle,94.44,
+eyb_light,train S1 -> test S2,LDA,pca,100.0,
+eyb_light,train S1 -> test S2,RBF SVM,lle,96.6,
+eyb_light,train S1 -> test S2,RBF SVM,pca,99.69,
+eyb_light,train S1 -> test S2,linear SVM,lle,95.68,
+eyb_light,train S1 -> test S2,linear SVM,pca,99.69,
+eyb_light,train S1 -> test S2,soft k-NN,lle,96.3,
+eyb_light,train S1 -> test S2,soft k-NN,pca,91.05,
+eyb_light,train S1 -> test S3,1-NN,lle,57.03,
+eyb_light,train S1 -> test S3,1-NN,pca,50.19,
+eyb_light,train S1 -> test S3,LDA,lle,52.09,
+eyb_light,train S1 -> test S3,LDA,pca,81.37,
+eyb_light,train S1 -> test S3,RBF SVM,lle,59.7,
+eyb_light,train S1 -> test S3,RBF SVM,pca,60.84,
+eyb_light,train S1 -> test S3,linear SVM,lle,57.41,
+eyb_light,train S1 -> test S3,linear SVM,pca,79.09,
+eyb_light,train S1 -> test S3,soft k-NN,lle,57.03,
+eyb_light,train S1 -> test S3,soft k-NN,pca,45.63,
+eyb_light,train S1 -> test S4,1-NN,lle,27.98,
+eyb_light,train S1 -> test S4,1-NN,pca,27.98,
+eyb_light,train S1 -> test S4,LDA,lle,28.95,
+eyb_light,train S1 -> test S4,LDA,pca,55.96,
+eyb_light,train S1 -> test S4,RBF SVM,lle,30.66,
+eyb_light,train S1 -> test S4,RBF SVM,pca,18.98,
+eyb_light,train S1 -> test S4,linear SVM,lle,34.55,
+eyb_light,train S1 -> test S4,linear SVM,pca,52.31,
+eyb_light,train S1 -> test S4,soft k-NN,lle,29.68,
+eyb_light,train S1 -> test S4,soft k-NN,pca,26.28,
+eyb_light,train S1 -> test S5,1-NN,lle,5.44,
+eyb_light,train S1 -> test S5,1-NN,pca,5.22,
+eyb_light,train S1 -> test S5,LDA,lle,6.12,
+eyb_light,train S1 -> test S5,LDA,pca,28.8,
+eyb_light,train S1 -> test S5,RBF SVM,lle,4.99,
+eyb_light,train S1 -> test S5,RBF SVM,pca,4.54,
+eyb_light,train S1 -> test S5,linear SVM,lle,10.43,
+eyb_light,train S1 -> test S5,linear SVM,pca,25.4,
+eyb_light,train S1 -> test S5,soft k-NN,lle,6.58,
+eyb_light,train S1 -> test S5,soft k-NN,pca,5.67,
+eyb_random,10/person,1-NN,lle,59.17,0.64
+eyb_random,10/person,1-NN,pca,49.63,0.99
+eyb_random,10/person,LDA,lle,61.86,2.01
+eyb_random,10/person,LDA,pca,84.62,1.68
+eyb_random,10/person,RBF SVM,lle,64.25,1.27
+eyb_random,10/person,RBF SVM,pca,82.55,1.6
+eyb_random,10/person,linear SVM,lle,64.42,1.11
+eyb_random,10/person,linear SVM,pca,81.64,1.0
+eyb_random,10/person,soft k-NN,lle,58.24,0.75
+eyb_random,10/person,soft k-NN,pca,45.4,1.16
+eyb_random,20/person,1-NN,lle,65.69,0.98
+eyb_random,20/person,1-NN,pca,59.39,0.23
+eyb_random,20/person,LDA,lle,67.9,1.12
+eyb_random,20/person,LDA,pca,88.6,0.94
+eyb_random,20/person,RBF SVM,lle,72.93,1.07
+eyb_random,20/person,RBF SVM,pca,90.02,1.13
+eyb_random,20/person,linear SVM,lle,74.95,0.88
+eyb_random,20/person,linear SVM,pca,88.03,1.14
+eyb_random,20/person,soft k-NN,lle,65.12,1.47
+eyb_random,20/person,soft k-NN,pca,55.89,1.15
+eyb_random,30/person,1-NN,lle,72.21,2.36
+eyb_random,30/person,1-NN,pca,63.73,0.9
+eyb_random,30/person,LDA,lle,72.28,0.99
+eyb_random,30/person,LDA,pca,89.58,0.5
+eyb_random,30/person,RBF SVM,lle,79.95,1.66
+eyb_random,30/person,RBF SVM,pca,93.53,0.8
+eyb_random,30/person,linear SVM,lle,82.23,1.54
+eyb_random,30/person,linear SVM,pca,91.42,0.81
+eyb_random,30/person,soft k-NN,lle,71.35,1.97
+eyb_random,30/person,soft k-NN,pca,62.28,0.75
+orl,3/person,1-NN,lle,87.5,1.87
+orl,3/person,1-NN,pca,88.36,1.07
+orl,3/person,LDA,lle,82.96,2.95
+orl,3/person,LDA,pca,86.14,2.07
+orl,3/person,RBF SVM,lle,89.29,1.19
+orl,3/person,RBF SVM,pca,85.43,1.56
+orl,3/person,linear SVM,lle,89.57,2.2
+orl,3/person,linear SVM,pca,86.96,1.16
+orl,3/person,soft k-NN,lle,85.61,1.1
+orl,3/person,soft k-NN,pca,79.96,2.15
+orl,4/person,1-NN,lle,88.42,2.14
+orl,4/person,1-NN,pca,91.88,2.24
+orl,4/person,LDA,lle,90.04,2.68
+orl,4/person,LDA,pca,93.38,2.28
+orl,4/person,RBF SVM,lle,91.54,2.19
+orl,4/person,RBF SVM,pca,91.04,1.82
+orl,4/person,linear SVM,lle,90.17,2.71
+orl,4/person,linear SVM,pca,91.46,1.95
+orl,4/person,soft k-NN,lle,88.0,2.38
+orl,4/person,soft k-NN,pca,84.62,2.18
+orl,5/person,1-NN,lle,90.2,2.15
+orl,5/person,1-NN,pca,94.35,1.92
+orl,5/person,LDA,lle,91.9,1.97
+orl,5/person,LDA,pca,96.3,1.84
+orl,5/person,RBF SVM,lle,93.4,1.84
+orl,5/person,RBF SVM,pca,94.55,1.76
+orl,5/person,linear SVM,lle,91.95,1.94
+orl,5/person,linear SVM,pca,94.1,1.78
+orl,5/person,soft k-NN,lle,90.4,2.08
+orl,5/person,soft k-NN,pca,88.25,2.55
+orl,6/person,1-NN,lle,91.88,1.59
+orl,6/person,1-NN,pca,95.5,1.99
+orl,6/person,LDA,lle,94.25,1.84
+orl,6/person,LDA,pca,97.56,1.36
+orl,6/person,RBF SVM,lle,93.94,2.26
+orl,6/person,RBF SVM,pca,96.31,1.43
+orl,6/person,linear SVM,lle,94.44,3.01
+orl,6/person,linear SVM,pca,95.25,1.07
+orl,6/person,soft k-NN,lle,91.38,2.44
+orl,6/person,soft k-NN,pca,91.38,2.26
+yale,leave-one-condition-out,1-NN,lle,87.27,18.49
+yale,leave-one-condition-out,1-NN,pca,89.09,14.69
+yale,leave-one-condition-out,LDA,lle,88.48,17.15
+yale,leave-one-condition-out,LDA,pca,91.52,16.35
+yale,leave-one-condition-out,RBF SVM,lle,90.3,15.6
+yale,leave-one-condition-out,RBF SVM,pca,90.91,14.38
+yale,leave-one-condition-out,linear SVM,lle,89.7,14.72
+yale,leave-one-condition-out,linear SVM,pca,90.91,17.96
+yale,leave-one-condition-out,soft k-NN,lle,87.88,17.84
+yale,leave-one-condition-out,soft k-NN,pca,83.03,20.52
