@@ -10,13 +10,17 @@ so all methods can be compared row by row. Run PCA first, because the comparison
 src/lle/core.py              LLE fit with a safe fallback, and the choice of K on validation folds
 scripts/05_run_lle.py        LLE on all four protocols                 (about 2 min)
 scripts/09_analyze_lle.py    significance tests: LLE vs PCA (Holm over 60 comparisons)
+scripts/10_lle_k_sensitivity.py   extra test: the same run with a wider K grid (see below)
 results/lle/                 accuracy_long.csv, summary_table.csv, significance.csv
+results/lle_k_sensitivity/   the same files for the wider K grid
 ```
 
 ```bash
 python scripts/02_run_pca_kpca.py      # if not already run (it writes results/pca_kpca/predictions.pkl)
 python scripts/05_run_lle.py
 python scripts/09_analyze_lle.py
+python scripts/10_lle_k_sensitivity.py  # optional extra test (about 10-15 min)
+python scripts/09_analyze_lle.py --lle-dir results/lle_k_sensitivity --out-dir results/lle_k_sensitivity
 ```
 
 ## How LLE works
@@ -61,10 +65,36 @@ Of 60 comparisons with PCA: **45 no significant difference, 12 worse, 3 better**
 * **LLE is far better than Isomap** under the same protocol (for example Ext. Yale B 30/person 1-NN: 72.2 vs 46.0).
 * Fit time: about 1.3 s per split on ORL and Yale, and 3 s on Ext. Yale B.
 
+## Extra test: a wider K grid
+
+In the main run K = 24, the largest value allowed, was picked most often. `10_lle_k_sensitivity.py`
+repeats the whole run with K ∈ {6, 12, 24, 36, 48}. Everything else is unchanged (same splits, seeds,
+d = 60, classifiers, and K chosen on validation folds only).
+
+| Mean accuracy (%) | PCA 1-NN | LLE 1-NN, K ≤ 24 | LLE 1-NN, K ≤ 48 | PCA RBF SVM | LLE RBF SVM, K ≤ 24 | LLE RBF SVM, K ≤ 48 |
+|---|---|---|---|---|---|---|
+| ORL 5/person | 94.3 | 90.2 | 91.5 | 94.6 | 93.4 | 94.1 |
+| Yale | 89.1 | 87.3 | 87.3 | 90.9 | 90.3 | 89.7 |
+| Ext. Yale B 30/person | 63.7 | 72.2 | **78.0** | 93.5 | 80.0 | 85.3 |
+
+* **Extended Yale B gains the most:** +5 to +10 points for every classifier at 10/20/30 per person.
+  ORL gains about 1 point, Yale is unchanged, and the lighting test is unchanged (it still picks K = 12).
+* Against PCA: **44 no significant difference, 11 worse, 5 better.** The 2 new "better" cases are
+  1-NN (+14.3) and soft k-NN (+15.7) on Ext. Yale B 30/person, and RBF SVM at 10/person is no longer
+  significantly worse. PCA + LDA / SVM is still the best overall.
+* On Ext. Yale B random splits K = 48, again the largest value, was picked in all 15 splits, so the best K
+  there may be even larger. Larger neighbourhoods suit this dataset because each person has many
+  photos under slowly changing light.
+* The main table above keeps K ≤ 24 so LLE stays directly comparable with Isomap.
+
+**SVM scaling check (the one done for Isomap) is not needed for LLE.** Every LLE training coordinate has
+exactly the same spread (the map is built from unit-length eigenvectors), so the SVMs' standardising
+step only multiplies all coordinates by the same number and cannot blow up small dimensions.
+
 ## Limitations
 
-* K = 24 (the top of the grid) was picked most often, so a larger K might do better. The grid was kept
-  the same as Isomap's for a fair comparison.
+* K was picked at the top of the grid most often, both for K ≤ 24 and for K ≤ 48 on Ext. Yale B
+  (see the extra test above).
 * The 10-dimension fallback in `fit_lle` was never needed in the final fits (all d = 60).
 * `results/lle/predictions.pkl` (per-image predictions for McNemar) is produced by the run but not
   committed, the same as for PCA and Isomap.
